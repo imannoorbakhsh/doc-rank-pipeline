@@ -2,7 +2,7 @@
 
 A lightweight, offline document-ranking pipeline with reproducible retrieval evaluation for Raspberry Pi-class hardware.
 
-**Status: ~60%, work in progress**
+
 
 ## Architecture
 
